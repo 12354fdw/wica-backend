@@ -5,6 +5,7 @@
 	"main": "index.js",
 	"scripts": {
 		"build": "esbuild src/index.ts --bundle --platform=node --format=esm --outfile=dist/index.js",
+		"dev": "tsx watch src/index.ts",
 		"lint": "eslint src/**/*.ts",
 		"format": "prettier --write ."
 	},
@@ -18,12 +19,14 @@
 		"esbuild": "^0.28.2",
 		"eslint": "^10.17.0",
 		"prettier": "^3.8.3",
+		"tsx": "^4.23.18",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.79.0"
 	},
 	"dependencies": {
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-prettier": "^5.5.7",
+		"fastify": "^5.12.10",
 		"globals": "^17.15.1"
 	}
 }
